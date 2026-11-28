@@ -4,11 +4,11 @@ title: "The Clean Two-Query Threshold for Unitary Synthesis"
 authors:
   - family-names: "Douglas"
     given-names: "Seth"
-version: 1.0.4
-date-released: 2026-09-13
+version: 1.0.5
+date-released: 2026-11-28
 type: software
 repository-code: "https://github.com/Apsiape/two-query-unitary-synthesis"
-doi: "10.5281/zenodo.22740995"
+doi: "10.5281/zenodo.22740994"
 license:
   - "CC-BY-4.0"
   - "MIT"
@@ -19,10 +19,10 @@ preferred-citation:
     - family-names: "Douglas"
       given-names: "Seth"
   year: 2026
-  version: 1.0.4
-  doi: "10.5281/zenodo.22740995"
-  url: "https://doi.org/10.5281/zenodo.22740995"
-  notes: "Preprint. Manuscript and prose: CC BY 4.0; verification code: MIT."
+  version: 1.0.5
+  doi: "10.5281/zenodo.22740994"
+  url: "https://doi.org/10.5281/zenodo.22740994"
+  notes: "Preprint. Manuscript and prose: CC BY 4.0; verification code: MIT. All-versions DOI 10.5281/zenodo.22740994; version 1.0.4: 10.5281/zenodo.22740995."
 keywords:
   - quantum query complexity
   - unitary synthesis

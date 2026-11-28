@@ -2,7 +2,7 @@
 
 **Seth Douglas**
 
-*Version 1.0.4 — 2026-09-13*
+*Version 1.0.5 — 2026-11-28*
 
 > Selected identities and finite instances are exercised by scripts in `verify/`,
 > and `STATUS.md` records, claim by claim, which checks exist, what has been independently
@@ -772,17 +772,32 @@ ancillas explicitly inside $`\log(2Q)`$, and, via Theorem 6.3, the oracle input 
 
 **What it does not cover.**
 
-1. **Three or more queries.** Nothing here bears on $`t\ge3`$. The natural conjecture, that the
-   width of the $`k`$-query clean class is $`O(N\cdot k\cdot\mathrm{polylog}\,Q)`$, is pinned
-   in exponent by [Ros26]: every unitary is implementable at $`k=\tilde O(\sqrt N)`$ with
-   $`\log Q=\mathrm{poly}(n)`$, so the width must reach the $`\Theta(N^{3/2})`$ width of the
-   unitary group there, which forces at least linear growth in $`k`$. A proof of the conjecture would
-   resolve the Aaronson–Kuperberg question negatively in the clean model. Less would do: any bound of the form
-   $`N\cdot\mathrm{poly}(k,\log Q)`$ already excludes universal clean synthesis at polynomial
-   depth and polynomial qubit count, since such a class could not $`\varepsilon`$-cover
-   $`U(N)`$, whose width is $`\Theta(N^{3/2})`$ (the argument of Corollary 6.2); and by
-   Theorem 7.2 the same bound at $`2k`$ insertions, in address form, would exclude it in the
-   garbage model as well. The two-query proof does not extend
+1. **Three or more queries.** Nothing here bears on $`t\ge3`$. For each fixed $`k\ge3`$,
+   whether the width of the $`k`$-query clean class is $`O_k(N\,\mathrm{polylog}\,Q)`$, the form
+   that Theorem 4.1 gives at $`k=2`$, remains open. Such a bound would exclude universal clean
+   $`k`$-query synthesis with polynomially many qubits, since the class could not
+   $`\varepsilon`$-cover $`U(N)`$, whose width is $`\Theta(N^{3/2})`$ (the argument after
+   Corollary 6.2); and by Theorem 7.2 the same bound at $`2k`$ insertions, in address form,
+   would exclude it in the garbage model as well. No such bound can hold with constants
+   independent of $`k`$: [Ros26] implements every unitary at $`k=\tilde O(\sqrt N)`$ with
+   $`\log Q=\mathrm{poly}(n)`$, so the width reaches $`\Theta(N^{3/2})`$ there. OpenAI's
+   preprint [OAI26] goes further. For each $`n`$ it gives one circuit with polynomially many
+   qubits and polynomially many calls to a Boolean oracle that, for every $`U\in U(N)`$ and a
+   suitable oracle, applies $`U`$ and returns every other qubit to zero within operator-norm
+   error $`1/10`$ on zero-workspace inputs [OAI26, proof of Theorem 1.1]. This is the
+   full-output approximate-clean guarantee of Section 2. If the construction is correct, this
+   one architecture $`\tfrac1{10}`$-covers $`U(N)`$, so its width is at least
+   $`\tfrac9{10}\,\mathbb E\|G\|_{S_1}=\Theta(N^{3/2})`$ while $`k`$ and $`\log Q`$ are
+   polynomial in $`n`$, and no bound of the form $`N\cdot\mathrm{poly}(k,\log Q)`$ holds.
+   Version 1.0.4 conjectured the bound $`O(N\cdot k\cdot\mathrm{polylog}\,Q)`$ for every $`k`$
+   and said that a proof would resolve the Aaronson–Kuperberg question negatively in the clean model.
+   The preprint's construction answers the constant-error form of that question positively in
+   the clean model; if it is correct, the conjecture fails. At three queries, Nehoran, Slote
+   and Yuen [NSY26, Theorem 1.2] implement every unitary with three queries to a diagonal phase
+   oracle on $`O(N\log\log(N/\varepsilon))`$ qubits, or six queries to a Boolean oracle,
+   returning the ancillas to their initial state up to operator-norm error $`\varepsilon`$.
+   There $`\log Q`$ is at least of order $`N\log\log(N/\varepsilon)`$, which is consistent
+   with a bound $`O_3(N\,\mathrm{polylog}\,Q)`$. The two-query proof does not extend
    as it stands: with a third insertion the coefficient matrix depends on the selector.
 2. **Parallel versus adaptive.** [LMW24] rule out polynomially many *parallel* queries. The
    difficulty at $`t\ge3`$ is therefore entirely in interleaving.
@@ -831,6 +846,11 @@ for exactly what is and is not certified.
   synthesis problem.* arXiv:2605.09957, 2026.
 - **[Ros26]** G. Rosenthal. *Query and depth upper bounds for quantum unitaries via Grover
   search.* Quantum, 2026, article 2144. arXiv:2111.07992.
+- **[OAI26]** OpenAI. *Polynomial-Time Unitary Synthesis from a Boolean Oracle.* OpenAI Math
+  Release preprint, 5 October 2026.
+  <https://github.com/openai/math/blob/main/preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/paper.pdf>.
+- **[NSY26]** B. Nehoran, J. Slote, H. Yuen. *All unitaries have constant depth quantum
+  circuits.* arXiv:2609.40351v2, 2026.
 - **[ABP18]** S. Arunachalam, J. Briët, C. Palazuelos. *Quantum query algorithms are
   completely bounded forms.* ITCS 2018; SIAM J. Comput. 48(3):903–925, 2019. arXiv:1711.07285.
 - **[KSW08]** D. Kretschmann, D. Schlingemann, R. F. Werner. *The information-disturbance

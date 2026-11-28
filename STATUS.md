@@ -1,5 +1,10 @@
 # STATUS — claim-by-claim ledger
 
+*Version 1.0.5 (prepared 2026-11-28) changes only Section 8, item 1: the k-query width
+conjecture of version 1.0.4 is restated as an open question at fixed k, since a later OpenAI
+preprint refutes it if its construction is correct, and Nehoran, Slote and Yuen are cited. No
+claim in the ledger below changes; see CHANGELOG.md.*
+
 *Updated 2026-09-13 for version 1.0.4. This file records support and scope.
 The self-contained mathematical manuscript is `paper/paper.tex`; its Markdown
 companion and this ledger must agree with it. See `VALIDATION.md` for the current

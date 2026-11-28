@@ -1,6 +1,19 @@
 # Changelog
 
-## 1.0.4 — 2026-09-13 release candidate
+## 1.0.5 — 2026-11-28 prepared correction (not yet released)
+
+- Section 8, item 1: version 1.0.4 conjectured that the width of the k-query clean class is
+  O(N k polylog Q) for every k, and said that a proof would answer the Aaronson–Kuperberg
+  question negatively in the clean model. OpenAI's preprint "Polynomial-Time Unitary Synthesis
+  from a Boolean Oracle" (5 October 2026) gives polynomial-size circuits with polynomially many
+  Boolean queries that restore the workspace within operator-norm error 1/10, which is the
+  paper's full-output clean guarantee; if that construction is correct, the conjecture fails,
+  and no bound N poly(k, log Q) holds. The item now states the fixed-k question,
+  O_k(N polylog Q) for each fixed k >= 3, as open, without a predicted answer.
+- Cites Nehoran, Slote and Yuen (arXiv:2609.40351v2): three diagonal-phase queries, or six
+  Boolean queries, on O(N log log(N/eps)) oracle qubits suffice for every unitary, with the
+  ancillas restored. Both works appeared after version 1.0.4.
+- No theorem, proof, number or label of version 1.0.4 changes.
 
 - Release-correction pass: explicitly reduced Boolean circuits to the abstract
   two-selector family and derived the projected error from full-output cleanup.

@@ -1,8 +1,14 @@
 # The Clean Two-Query Threshold for Unitary Synthesis
 
-**Seth Douglas** · version 1.0.4 · 2026-09-13
+**Seth Douglas** · version 1.0.5 · 2026-11-28
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22740995.svg)](https://doi.org/10.5281/zenodo.22740995)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22740994.svg)](https://doi.org/10.5281/zenodo.22740994)
+
+Version 1.0.5 corrects Section 8, item 1: the conjecture of version 1.0.4 on the width of the
+k-query clean class is restated as an open question at fixed k, because OpenAI's preprint on
+polynomial-time unitary synthesis from a Boolean oracle refutes it if its construction is
+correct; the item also cites Nehoran, Slote and Yuen. See [CHANGELOG.md](CHANGELOG.md). The
+all-versions DOI above resolves to the latest archived version.
 
 A focused research repository: one self-contained paper, two companion notes, nine
 finite-check scripts, and seven scoped Lean declarations. The complete analytic proof
