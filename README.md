@@ -20,8 +20,9 @@ Read the [manuscript PDF](paper/paper.pdf), the
 
 The [final adversarial AI audit](audit/2026-09-13-final-adversarial-audit.md)
 found no remaining mathematical or artifact-integrity blocker within its inspected
-scope. The [v1.0.4 release](https://github.com/Apsiape/two-query-unitary-synthesis/releases/tag/v1.0.4)
-is public and [archived on Zenodo](https://doi.org/10.5281/zenodo.22740995).
+scope. The [v1.0.5 release](https://github.com/Apsiape/two-query-unitary-synthesis/releases/tag/v1.0.5)
+is public and [archived on Zenodo](https://doi.org/10.5281/zenodo.24638146); version 1.0.4 is
+[10.5281/zenodo.22740995](https://doi.org/10.5281/zenodo.22740995).
 See the [archival verification record](publication/ARCHIVAL-RECORD.md).
 Archival publication does not constitute journal acceptance or peer review.
 

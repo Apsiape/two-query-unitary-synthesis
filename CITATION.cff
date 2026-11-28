@@ -8,7 +8,7 @@ version: 1.0.5
 date-released: 2026-11-28
 type: software
 repository-code: "https://github.com/Apsiape/two-query-unitary-synthesis"
-doi: "10.5281/zenodo.22740994"
+doi: "10.5281/zenodo.24638146"
 license:
   - "CC-BY-4.0"
   - "MIT"
@@ -20,9 +20,9 @@ preferred-citation:
       given-names: "Seth"
   year: 2026
   version: 1.0.5
-  doi: "10.5281/zenodo.22740994"
-  url: "https://doi.org/10.5281/zenodo.22740994"
-  notes: "Preprint. Manuscript and prose: CC BY 4.0; verification code: MIT. All-versions DOI 10.5281/zenodo.22740994; version 1.0.4: 10.5281/zenodo.22740995."
+  doi: "10.5281/zenodo.24638146"
+  url: "https://doi.org/10.5281/zenodo.24638146"
+  notes: "Preprint. Manuscript and prose: CC BY 4.0; verification code: MIT. All-versions DOI 10.5281/zenodo.22740994; version 1.0.5: 10.5281/zenodo.24638146; version 1.0.4: 10.5281/zenodo.22740995."
 keywords:
   - quantum query complexity
   - unitary synthesis
