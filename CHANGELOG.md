@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.5 — 2026-11-28 prepared correction (not yet released)
+## 1.0.5 — 2026-11-28 (doi:10.5281/zenodo.24638146)
 
 - Section 8, item 1: version 1.0.4 conjectured that the width of the k-query clean class is
   O(N k polylog Q) for every k, and said that a proof would answer the Aaronson–Kuperberg
